@@ -28,7 +28,7 @@ You have access to 10 TB of  __temporary__ storage. It is located in a subdirect
 The `/scratch` directory is for individual use and is not shareable with other users.
 
 {{< warning  >}}
-/scratch is __NOT__ permanent storage and files that have not been accessed for more than 90 days will be marked for deletion. 
+/scratch is __NOT__ permanent storage and files that have not been accessed for more than 60 days will be marked for deletion. Circumventing this policy to retain data beyond this period is not permitted and may result in suspension
 {{< /warning >}}
 
 ## Leased Storage
