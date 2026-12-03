@@ -19,7 +19,7 @@ What folder you are submitting your job from matters. Not all filesystems are eq
  * Project - Versatile leased storage. Filesystem is higher performing and great for jobs. Its quota is adjustable, and is a space to share data within a research group. More expensive than Standard storage.
 
 {{< alert >}}
-The scratch system is not permanent storage, and files older than 90 days will be marked for deleting (purging). You should keep copies of your programs and data in more permanent locations such as your home directory, leased storage such as /project or /standard, or on your lab workstation. After your jobs finish, copy the results to permanent storage.
+The scratch system is not permanent storage, and files older than 60 days will be marked for deleting (purging). You should keep copies of your programs and data in more permanent locations such as your home directory, leased storage such as /project or /standard, or on your lab workstation. After your jobs finish, copy the results to permanent storage.
 {{< /alert >}}
 
 ## Submitting a Job
