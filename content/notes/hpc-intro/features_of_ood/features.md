@@ -63,9 +63,9 @@ Then there is the Utilities tab on the right. There are a couple of different ut
 
 Another option in the Utilities tab is Queue Status, which gives you a snapshot of the different queues at a given moment. For instance, I can see that the GPU queue is very busy with about 700 jobs pending right now, whereas standard isn't super busy with only 30 jobs pending and about 250 running, leaving a lot of free cores.
 
-Another option in Utilities is Check Scratch for Purge. The scratch file system has a 90-day purge policy, meaning data is automatically deleted if you haven't used it in a while. This feature allows you to check your scratch files to see if anything is going to be deleted soon.
+Another option in Utilities is Check Scratch for Purge. The scratch file system has a 60-day purge policy, meaning data is automatically deleted if you haven't used it in a while. This feature allows you to check your scratch files to see if anything is going to be deleted soon.
 
-If I run this, I can see a couple of purge dates, as well as the number of files. I've got some files here that are going to be deleted soon. You can then save this list to your home folder to take action on it. You can save that list to your scratch folder to keep it in scratch or download those names locally.
+If I run this, I can see a couple of purge dates, as well as the number of files. As you can see, I've got some files here that are going to be deleted soon. You can then save this list to your home folder to take action on it. You can save that list to your scratch folder to keep it in scratch or download those names locally.
 
 It's important to note that these buttons only save a list of file names, not the files themselves. You need to view the list and take action on it.
 
