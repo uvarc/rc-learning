@@ -13,7 +13,7 @@ Software that has not already been approved for use in the HSZ must undergo a se
 
 ## Linux VMs – Software Modules
 
-Linux VMs include a base installation of software by default. Users access installed software through the Lmod Module System.
+**Linux VMs** include a [base installation](https://archive.rc.virginia.edu/userinfo/ivy/ivy-linux-sw/) of software by default. Users access installed software through the Lmod Module System.
 
 To use an application, load its corresponding module using the module load command. For example:
 
@@ -45,14 +45,14 @@ By default, both languages may install packages or environments to your `/home` 
 
 Instructions for each are posted on our website:
 
-- [Conda environments](https://archive.rc.virginia.edu/userinfo/hpc/software/miniforge/#using-conda-environments-on-rio "Using Conda Environments on Rio page from the RC Website")
-- [R libraries](https://archive.rc.virginia.edu/userinfo/hpc/software/r/#submitting-jobs-to-rio "Submitting Jobs to Rio page from the RC Website")
+- [Conda environments](https://archive.rc.virginia.edu/userinfo/hpc/software/miniforge/)
+- [R libraries](https://archive.rc.virginia.edu/userinfo/hpc/software/r/)
 
 Additional configuration is not necessary when using interactive JupyterLab or RStudio sessions from OOD.
 
 ## Windows Software
 
-Windows VMs include a selection of preinstalled Microsoft and analytical software including:
+**Windows VMs** include a selection of preinstalled Microsoft and analytical software including:
 
 - Microsoft software - Office LTSC 2024, Visual Studio Code
 - Development and analytical software - Miniforge, R, RStudio.

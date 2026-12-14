@@ -17,16 +17,16 @@ From a researcher’s perspective, the HSZ is primarily composed of three distin
 
 Together, these components provide a secure environment for accessing, analyzing, and storing highly sensitive research data.
 
-- The access zone is where researchers log into their Ivy Virtual Machine (VM). An Ivy VM provides a secure cloud computing environment available in both Windows and Linux operating systems. To provide project-level resource isolation, each project is provisioned with its own VM. Multiple authorized users are able to access and work within a project’s VM concurrently.
-- The compute zone is the Rio HPC cluster, which provides computational resources for analyses. It currently includes CPU nodes and NVIDIA HGX H200, NVIDIA GH200, and L40 GPU nodes. Researchers submit computational jobs to Rio through the Open OnDemand web portal or from their Ivy VM's terminal using the Slurm workload manager.
-- The storage zone provides centralized storage resources for projects and is composed of High Security Research Project (`/project`) and Standard (`/standard`) storage. Each project is provisioned with 1 TB of High Security Research Standard storage at no cost. Additional storage, including high-performance Project storage suitable for Rio HPC analyses, can be requested through the RC Resource Portal.
+- The **access zone** is where researchers log into their **Ivy Virtual Machine (VM)**. An Ivy VM provides a secure cloud computing environment available in both Windows and Linux operating systems. To provide project-level resource isolation, each project is provisioned with its own VM. Multiple authorized users are able to access and work within a project’s VM concurrently.
+- The **compute zone** is the **Rio HPC** cluster, which provides computational resources for analyses. It currently includes CPU nodes and NVIDIA HGX H200, NVIDIA GH200, and L40 GPU nodes. Researchers submit computational jobs to Rio through the Open OnDemand web portal or from their Ivy VM's terminal using the Slurm workload manager.
+- The **storage zone** provides centralized storage resources for projects and is composed of High Security Research **Project** (`/project`) and **Standard** (`/standard`) storage. Each project is provisioned with 1 TB of High Security Research Standard storage at no cost. Additional storage, including high-performance Project storage suitable for Rio HPC analyses, can be requested through the [RC Resource Portal](https://user-resource-requests.rc.virginia.edu/home).
 
 ## Permitted Data Types
 
-The HSZ is authorized to host the following regulated data types: highly-sensitive data, health research data with PHI, Controlled Unclassified Information (CUI), NIH Controlled-Access Data (CAD), FERPA, and Export Controlled.
+The HSZ is authorized to host the following regulated data types: highly-sensitive data, health research data with PHI, [Controlled Unclassified Information (CUI)](https://security.research.virginia.edu/research-data-security-compliance/controlled-unclassified-information), [NIH Controlled-Access Data (CAD)](https://grants.nih.gov/policy-and-compliance/policy-topics/sharing-policies/accessing-data/requirements), FERPA, and [Export Controlled](https://security.research.virginia.edu/export-controls/export-controls-regulations).
 
 While specifically designed for highly sensitive data, public, internal-use, and sensitive data are also permitted to be stored and processed in the HSZ.
 
 {{< info >}}
-Note: not all regulated data types are authorized for use with Rio HPC. For more information on the data types, please see the [RC Systems Data Sensitivity page](https://www.rc.virginia.edu/getting-started/get-access-high-performance-computing-resources/rc-systems-data-sensitivity) on our website.
+Note: not all regulated data types are authorized for use with Rio HPC. For more information on the data types, please see the [RC Systems Data Sensitivity page](https://rc.virginia.edu/getting-started/get-access-high-performance-computing-resources/rc-systems-data-sensitivity) on our website.
 {{< /info >}}

@@ -11,11 +11,11 @@ To maintain the high security posture of the HSZ, access to external websites is
 
 ## Globus
 
-Globus is the primary data transfer tool for transferring data into the HSZ. It is a research data management services developed by the University of Chicago to transfer, synchronize, and share datasets across storage systems. It is available through the Globus Web Interface or the Globus CLI.
+Globus is the primary data transfer tool for transferring data into the HSZ. It is a research data management services developed by the University of Chicago to transfer, synchronize, and share datasets across storage systems. It is available through the [Globus Web Interface](https://app.globus.org/) or the [Globus CLI](https://docs.globus.org/cli/).
 
-Transfers using Globus travel through the UVA IVY DTN. The UVA IVY DTN is a high assurance subscription that enforces encryption of protected data during transit in addition to enhanced security features.
+Transfers using Globus travel through the **UVA IVY DTN**. The UVA IVY DTN is a [high assurance](https://docs.globus.org/guides/overviews/high-assurance/) subscription that enforces encryption of protected data during transit in addition to enhanced security features.
 
-Please see our tutorial on [Using Globus to Transfer Data](/tutorials/globus-data-transfer/) as well as Globus’ documentation for more information on how to leverage it for your project’s workflows.
+Please see our tutorial on [Using Globus to Transfer Data](/notes/globus-data-transfer/) as well as Globus’ [documentation](https://docs.globus.org/) for more information on how to leverage it for your project’s workflows.
 
 ## HTTP Proxy
 

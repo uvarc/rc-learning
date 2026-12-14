@@ -9,7 +9,7 @@ menu:
 
 Now that the resources have been provisioned you are ready to connect to the system.
 
-Connecting to the VM can be done using different methods depending on the OS. Reminder: you must enable the HSVPN on your workstation to access the VM.
+Connecting to the VM can be done using different methods depending on the OS. **Reminder**: you must enable the HSVPN on your workstation to access the VM.
 
 ## Linux VMs
 

@@ -9,7 +9,7 @@ menu:
 
 HSZ projects can be requested by the Principal Investigator via the [Ivy Services Application](https://services.rc.virginia.edu/). This application is also used to manage user access management once a project is provisioned.
 
-Access to the application is restricted to the UVA academic network. Users must be connected to the UVA on-Grounds network (eduroam) or the UVA VPN.
+Access to the application is restricted to the **UVA academic network**. Users must be connected to the UVA on-Grounds network (eduroam) or the UVA VPN.
 
 Once a project provisioning request is submitted RC staff will review the project and begin provisioning the resource and users for access.
 

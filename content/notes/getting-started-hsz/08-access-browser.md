@@ -9,7 +9,7 @@ menu:
 ---
 
 1. Start the HSVPN.
-2. Open a web browser and enter the IP address of your VM (e.g. `https://10.xxx.xx.xxx`). The IP address can be found on the project page on the Ivy Services App.
+2. Open a web browser and enter the IP address of your VM (e.g. `https://10.xxx.xx.xxx`). The IP address can be found on the project page on the **Ivy Services App**.
 
     {{< info >}}Note: you may receive a private connection warning message when accessing from the browser. Select Advanced Settings and Proceed to `10.xxx.xx.xxx` to connect.{{< /info >}}
 
