@@ -12,7 +12,7 @@ menu:
     name: Features of Open OnDemand
 ---
 
-{{< youtube-reduced-width id="MpzThi43iak" maxwidth="600px" title="Features of Open OnDemand video" transcriptid="features-transcript" >}}
+{{< youtube-reduced-width id="-qLp41HW3LA" maxwidth="600px" title="Features of Open OnDemand video" transcriptid="features-transcript" >}}
 
 Open OnDemand has many features accessible directly from the menu bar.
 
