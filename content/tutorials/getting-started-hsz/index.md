@@ -5,7 +5,7 @@ summary: "This tutorial provides an overview on the High Security Zone including
 # Schedule page publish date (NOT talk date).
 publishDate: "2026-12-08T00:00:00"
 
-authors: [as, pbo, cmd]
+authors: [as, cmd, "Andrew Strumpf"]
 tags: [HPC_Intro]
 categories: ["HPC Intro"]
 
