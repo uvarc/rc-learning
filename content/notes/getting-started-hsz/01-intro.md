@@ -19,7 +19,7 @@ Together, these components provide a secure environment for accessing, analyzing
 
 - The **access zone** is where researchers log into their **Ivy Virtual Machine (VM)**. An Ivy VM provides a secure cloud computing environment available in both Windows and Linux operating systems. To provide project-level resource isolation, each project is provisioned with its own VM. Multiple authorized users are able to access and work within a project’s VM concurrently.
 - The **compute zone** is the **Rio HPC** cluster, which provides computational resources for analyses. It currently includes CPU nodes and NVIDIA HGX H200, NVIDIA GH200, and L40 GPU nodes. Researchers submit computational jobs to Rio through the Open OnDemand web portal or from their Ivy VM's terminal using the Slurm workload manager.
-- The **storage zone** provides centralized storage resources for projects and is composed of High Security Research **Project** (`/project`) and **Standard** (`/standard`) storage. Each project is provisioned with 1 TB of High Security Research Standard storage at no cost. Additional storage, including high-performance Project storage suitable for Rio HPC analyses, can be requested through the [RC Resource Portal](https://user-resource-requests.rc.virginia.edu/home).
+- The **storage zone** provides centralized storage resources for projects and is composed of High Security Research **Project** (`/project`) and **Standard** (`/standard`) storage. Each project is provisioned with 1 TB of High Security Research Standard storage at no cost. Additional storage, including high-performance Project storage suitable for Rio HPC analyses, can be requested through the [RC Resources Portal](https://user-resource-requests.rc.virginia.edu/home).
 
 ## Permitted Data Types
 

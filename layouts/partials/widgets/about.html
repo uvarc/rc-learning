@@ -30,7 +30,7 @@
       {{ end }}
 
       <div class="portrait-title">
-        <h1>{{ $person_page.Title }}</h1>
+        <h1>{{ with $person.name_link }}<a href="{{ . | safeURL }}" title="{{ $person_page.Title }}'s profile">{{ end }}{{ $person_page.Title }}{{ with $person.name_link }}</a>{{ end }}</h1>
         {{ with $person.role }}<h3>{{ . | markdownify | emojify }}</h3>{{ end }}
 
         {{ range $person.organizations }}
