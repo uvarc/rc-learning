@@ -23,7 +23,7 @@ Similar to SSZ, `/standard` storage is recommended for long-term storage of HPC 
 
 ## Requesting Storage
 
-1 TB of `/standard` is provisioned to each project at no cost. Additional storage, including `/project`, can be requested using the [Research Computing Resource Portal](https://rc.virginia.edu/request-manage/research-computing-resources-portal).
+1 TB of `/standard` is provisioned to each project at no cost. Additional storage, including `/project`, can be requested using the [Research Computing Resources Portal](https://rc.virginia.edu/request-manage/research-computing-resources-portal).
 
 ## Rio HPC
 
