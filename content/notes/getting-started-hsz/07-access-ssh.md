@@ -1,5 +1,5 @@
 ---
-title: Linux VM - Access from SSH
+title: Linux VM – Access from SSH
 date: 2026-12-08T00:00:00Z
 type: docs
 weight: 70
